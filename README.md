@@ -1,6 +1,6 @@
 # Antigravity Global Skills Collection
 
-Personal collection of **141 Agent Skills** (`skills/`) for **Google Antigravity** (and compatible Agent Skills clients like Claude Code, Codex, Cursor).
+Personal collection of **169 Agent Skills** (`skills/`) for **Google Antigravity** (and compatible Agent Skills clients like Claude Code, Codex, Cursor).
 
 Includes:
 - **Superpowers** (`obra/superpowers` — 15 workflow/TDD/debugging skills)
@@ -8,6 +8,7 @@ Includes:
 - **Anthropic Official Skills** (`frontend-design`, `skill-creator`, `mcp-builder`, `webapp-testing`)
 - **Playwright** (`lackeyjb/playwright-skill`)
 - **Blender Image to 3D** (`majidmanzarpour/blender-game-skills`)
+- **Blender Full Suite** (`EL4CTEO/blender-skills` — 28 skills: Geometry Nodes, Rigging, PBR Materials, Sculpting, Animation, Simulation, NPR, Baking, Export, etc.)
 - **Claude Drawing** (`cloveric/claude-drawing-skill` — 83 procedural styles)
 - **iOS Simulator** (`conorluddy/ios-simulator-skill`)
 - Plus 99+ full-stack, backend, database, cloud, DevOps, AI/RAG, and UI/UX skills.
